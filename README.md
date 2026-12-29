@@ -11,6 +11,7 @@ That makes me a fit for forward-deployed and DevOps work: I am comfortable in a 
 | Every repo builds and tests in CI | The `checks` badge on each project below |
 | Containers run locked down | [AG3NTS compose file](https://github.com/Aim67TQ7/AG3NTS/blob/main/docker-compose.yml): read-only filesystem, all capabilities dropped, health check |
 | Operations problems get a tested fix, not a manual step | [Proxy firewall reconciler](https://github.com/Aim67TQ7/AG3NTS/blob/main/deploy/operis-proxy-firewall-sync.py) with a systemd timer and [unit tests](https://github.com/Aim67TQ7/AG3NTS/blob/main/deploy/test_proxy_firewall.py) |
+| Infrastructure is code, and a bad release rolls itself back | [pete-mcp on AWS](https://github.com/Aim67TQ7/pete-mcp/tree/main/infra): Terraform for ECS Fargate, keyless deploys through OIDC, smoke test and automatic rollback. Validated in CI; not yet applied to a live account |
 | Images are built in CI and released by tag | [pete-mcp workflows](https://github.com/Aim67TQ7/pete-mcp/tree/main/.github/workflows) |
 | Tenants are isolated in the database, not in application code | [Operis schema](https://github.com/Aim67TQ7/Operis/blob/main/supabase/schema.sql) and its isolation tests |
 | Secrets are referenced, never stored in a design or a repo | [AG3NTS design decisions](https://github.com/Aim67TQ7/AG3NTS#design-decisions) |
